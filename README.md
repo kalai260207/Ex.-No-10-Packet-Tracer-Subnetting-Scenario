@@ -17,6 +17,8 @@ ________________________________________<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________
 # Network Topology Diagram
+<img width="1589" height="990" alt="image" src="https://github.com/user-attachments/assets/6501541c-e26f-474b-b516-0c6b769df234" />
+
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
 ________________________________________
 # Addressing Table
@@ -112,6 +114,12 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
+<img width="1917" height="1196" alt="image" src="https://github.com/user-attachments/assets/f68e554d-2eef-4ae9-9029-a48e0b90743c" />
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/7d1b8711-135a-4af9-b31b-75df97e47e94" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/078aa07c-d918-4d78-bec1-2092d0900069" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/cc3c4e70-caa2-4314-8c06-b314ad084c8f" />
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/f188370b-6d05-4531-910f-580508a9ffc0" />
+
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC<br>
 ________________________________________<br>
