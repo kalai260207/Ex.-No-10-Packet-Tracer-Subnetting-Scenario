@@ -114,11 +114,15 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-<img width="1917" height="1196" alt="image" src="https://github.com/user-attachments/assets/f68e554d-2eef-4ae9-9029-a48e0b90743c" />
-<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/7d1b8711-135a-4af9-b31b-75df97e47e94" />
-<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/078aa07c-d918-4d78-bec1-2092d0900069" />
-<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/cc3c4e70-caa2-4314-8c06-b314ad084c8f" />
-<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/f188370b-6d05-4531-910f-580508a9ffc0" />
+<img width="813" height="562" alt="image" src="https://github.com/user-attachments/assets/f5a84895-eb2e-41da-b8f9-c8a78eb9d4fb" />
+
+<img width="896" height="577" alt="image" src="https://github.com/user-attachments/assets/1cc233f7-3cde-4ec5-97f5-b5b41c1a3cf1" />
+
+<img width="987" height="613" alt="image" src="https://github.com/user-attachments/assets/1f70fc77-9158-49f8-a635-6fc8bf9d4a61" />
+
+<img width="707" height="435" alt="image" src="https://github.com/user-attachments/assets/50076aaa-e451-4a7f-b5fc-93ccc0b18ac6" />
+
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/b0ad16ac-e776-4c5f-99d8-d1d8267c1af2" />
 
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC<br>
